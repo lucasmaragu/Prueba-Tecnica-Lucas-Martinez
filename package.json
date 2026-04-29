@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build:css": "sass scss/style.scss assets/css/style.css --no-source-map",
+    "watch:css": "sass --watch scss/style.scss:assets/css/style.css --no-source-map"
+  },
+  "dependencies": {
+    "sass": "^1.99.0"
+  }
+}
